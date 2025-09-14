@@ -1,0 +1,5 @@
+names:
+  0: license_plate
+nc: 1
+train:  /content/License-Plate-Data/train/images
+val: /content/License-Plate-Data/test/images
